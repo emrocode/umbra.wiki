@@ -51,6 +51,37 @@ body {
 |useLocalStorage|Boolean|Use local storage (Stores data that persists beyond the current browser session)|
 |useSessionStorage|Boolean|Use session storage (Stores data that is only needed during the current browser session)|
 |useColorScheme|String[]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
+## Use with Tailwind CSS
+v3.x
+```js
+// tailwind.config.js
+darkMode: ['selector', '[data-theme="dark"]']
+```
+v4.x
+```css
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+@theme {
+  --color-background: #fff;
+  --color-body: #000;
+}
+
+@layer theme {
+  :root {
+    @variant dark {
+      --color-background: #000;
+      --color-body: #fff;
+    }
+  }
+}
+
+@layer base {
+  html,
+  body {
+    @apply bg-background text-body;
+  }
+}
+```
 ## Example usage
 - [Vite (Vanilla)]
 - [Vite (React)]
