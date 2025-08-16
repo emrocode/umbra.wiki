@@ -66,16 +66,12 @@ v4.x
   --color-body: #000;
 }
 
-@layer theme {
-  :root {
-    @variant dark {
-      --color-background: #000;
-      --color-body: #fff;
-    }
-  }
-}
-
 @layer base {
+  @variant dark {
+    --color-background: #000;
+    --color-body: #fff;
+  }
+
   html,
   body {
     @apply bg-background text-body;
