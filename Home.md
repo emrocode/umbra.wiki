@@ -1,13 +1,13 @@
 # Welcome to the darkify-js wiki!
 [Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
 
-## :package: Installation
+## 📦 Installation
 To install [Darkify] in your project, you can use npm or any other package manager:
 ```bash
 npm install darkify-js
 ```
 
-## :gear: Setup
+## ⚙️ Setup
 Create a button with any ID
 ```html
 <button type="button" id="element">Toggle theme</button>
