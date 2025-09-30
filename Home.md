@@ -2,7 +2,7 @@
 [Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
 
 ## 📦 Installation
-To install [Darkify] in your project, you can use npm or any other package manager:
+To install `darkify-js` in your project, you can use npm or any other package manager:
 ```bash
 npm install darkify-js
 ```
@@ -34,49 +34,18 @@ You have full control over css
 ```css
 :root {
   --background: #fff;
-  --text: #000;
+  --foreground: #000;
 }
 
-:root[data-theme="dark"] {
+:root:is([data-theme="dark"]) {
   --background: #000;
-  --text: #fff;
+  --foreground: #fff;
 }
 
 html,
 body {
   background-color: var(--background);
-  color: var(--text);
-}
-```
-
-Use with Tailwind CSS
-
-v3.x
-```js
-// tailwind.config.js
-darkMode: ['selector', '[data-theme="dark"]']
-```
-v4.x
-```css
-@import "tailwindcss";
-
-@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
-
-@theme {
-  --color-background: #fff;
-  --color-body: #000;
-}
-
-@variant dark {
-  --color-background: #000;
-  --color-body: #fff;
-}
-
-@layer base {
-  html,
-  body {
-    @apply bg-background text-body;
-  }
+  color: var(--foreground);
 }
 ```
 
