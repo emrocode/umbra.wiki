@@ -1,4 +1,4 @@
-## Use with TailwindCSS
+## TailwindCSS
 
 v3.x
 ```js
