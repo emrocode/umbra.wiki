@@ -1,13 +1,21 @@
-# Welcome to the darkify-js wiki!
+<div align="center">
+<img src="https://images.ctfassets.net/sfmlkdrheg7o/3fcytUmZ2FykFXGTTGxJQK/10998d285f6e0a956aaabf172849b2c5/darkify_js.png" alt="" />
+
+\
+_Create an easy dark mode\
+for your site_
+</div>
+
+## Welcome to darkify-js!
 [Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
 
-## 📦 Installation
+### 📦 Installation
 To install `darkify-js` in your project, you can use npm or any other package manager:
 ```bash
 npm install darkify-js
 ```
 
-## ⚙️ Setup
+### ⚙️ Setup
 Create a button with any ID
 ```html
 <button type="button" id="element">Toggle theme</button>
@@ -30,7 +38,7 @@ const options = {
 var darkMode = new Darkify("#element", options)
 ```
 
-You have full control over css
+You have full control over css. [See tailwindcss implementation](usage)
 ```css
 :root {
   --background: #fff;
@@ -49,7 +57,9 @@ body {
 }
 ```
 
-## Options
+---
+
+### Options
 |Option|Type|Description|
 |:-----|:---|:----------|
 |autoMatchTheme|Boolean|Automatically select the default system theme|
@@ -57,17 +67,21 @@ body {
 |useSessionStorage|Boolean|Use session storage (Stores data that is only needed during the current browser session)|
 |useColorScheme|String[]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 
-## Example usage
+---
+
+### Examples
 - [Vite (Vanilla)]
 - [Vite (React)]
 
-## Community articles
+---
+
+### Community articles
 - [cssscript.com/minimal-automatic-dark-mode]
 - [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]
 
 [Darkify]: https://npm.im/darkify-js
 [options]: #options
-[demos]: #example-usage
+[usage]: https://github.com/emrocode/darkify-js/wiki/Usage
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-darkifyjs1?file=index.js
 [Vite (React)]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
