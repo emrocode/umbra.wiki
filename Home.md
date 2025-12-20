@@ -1,4 +1,4 @@
-## Welcome to darkify-js!
+## Welcome to darkify-js wiki!
 [Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
 
 ### 📦 Installation
