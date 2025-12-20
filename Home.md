@@ -1,11 +1,3 @@
-<div align="center">
-<img src="https://images.ctfassets.net/sfmlkdrheg7o/3fcytUmZ2FykFXGTTGxJQK/10998d285f6e0a956aaabf172849b2c5/darkify_js.png" alt="" />
-
-\
-_Create an easy dark mode\
-for your site_
-</div>
-
 ## Welcome to darkify-js!
 [Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
 
