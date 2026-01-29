@@ -49,9 +49,7 @@ body {
 }
 ```
 
----
-
-### Options
+## Options
 |Option|Type|Description|
 |:-----|:---|:----------|
 |autoMatchTheme|Boolean|Automatically select the default system theme|
@@ -59,15 +57,11 @@ body {
 |useSessionStorage|Boolean|Use session storage (Stores data that is only needed during the current browser session)|
 |useColorScheme|String[]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 
----
-
-### Examples
+## Examples
 - [Vite (Vanilla)]
 - [Vite (React)]
 
----
-
-### Community articles
+## Community articles
 - [cssscript.com/minimal-automatic-dark-mode]
 - [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]
 
