@@ -1,5 +1,5 @@
 ## Welcome to darkify-js wiki!
-[Darkify] is a lightweight library that allows you to easily implement a dark mode on your website with minimal configuration.
+[Darkify] is a lightweight library designed to implement dark mode on any website with minimal configuration.
 
 ### 📦 Installation
 To install `darkify-js` in your project, you can use npm or any other package manager:
@@ -10,7 +10,7 @@ npm install darkify-js
 ### ⚙️ Setup
 Create a button with any ID
 ```html
-<button type="button" id="element">Toggle theme</button>
+<button id="darkify-toggle-btn" type="button">Toggle theme</button>
 ```
 
 In your main.js file set some [options]
@@ -27,7 +27,7 @@ const options = {
 // useSessionStorage: default is false
 // useColorScheme: default is ['#ffffff', '#000000']
 
-var darkMode = new Darkify("#element", options)
+var darkMode = new Darkify("#darkify-toggle-btn", options)
 ```
 
 You have full control over css. [See tailwindcss implementation](usage)
@@ -37,7 +37,7 @@ You have full control over css. [See tailwindcss implementation](usage)
   --foreground: #000;
 }
 
-:root:is([data-theme="dark"]) {
+:root:where([data-theme="dark"]) {
   --background: #000;
   --foreground: #fff;
 }
