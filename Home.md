@@ -30,7 +30,7 @@ const options = {
 var darkMode = new Darkify("#darkify-toggle-btn", options)
 ```
 
-You have full control over css. [See tailwindcss implementation](usage)
+You have full control over css. [See tailwindcss implementation](usage#tailwindcss)
 ```css
 :root {
   --background: #fff;
@@ -67,7 +67,6 @@ body {
 
 [Darkify]: https://npm.im/darkify-js
 [options]: #options
-[usage]: https://github.com/emrocode/darkify-js/wiki/Usage
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-darkifyjs1?file=index.js
 [Vite (React)]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
