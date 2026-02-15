@@ -30,7 +30,7 @@ const options = {
 var darkMode = new Darkify("#darkify-toggle-btn", options)
 ```
 
-You have full control over css. [See tailwindcss implementation](https://github.com/emrocode/darkify-js/wiki/usage#tailwindcss)
+You have full control over css
 ```css
 :root {
   --background: #fff;
@@ -55,7 +55,7 @@ body {
 |autoMatchTheme|Boolean|Automatically select the default system theme|
 |useLocalStorage|Boolean|Use local storage (Stores data that persists beyond the current browser session)|
 |useSessionStorage|Boolean|Use session storage (Stores data that is only needed during the current browser session)|
-|useColorScheme|String[]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
+|useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 
 ## Examples
 - [Vite (Vanilla)]
