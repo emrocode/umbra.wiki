@@ -10,7 +10,7 @@ npm install darkify-js
 ### ⚙️ Setup
 Create a button with any ID
 ```html
-<button id="darkify-toggle-btn" type="button">Toggle theme</button>
+<button id="element" type="button">Toggle theme</button>
 ```
 
 In your main.js file set some [options]
@@ -27,7 +27,7 @@ const options = {
 // useSessionStorage: default is false
 // useColorScheme: default is ['#ffffff', '#000000']
 
-var darkMode = new Darkify("#darkify-toggle-btn", options)
+var darkMode = new Darkify("#element", options)
 ```
 
 You have full control over css
