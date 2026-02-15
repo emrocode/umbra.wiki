@@ -3,11 +3,11 @@
 import { create } from "zustand";
 import Darkify from "darkify-js";
 
-let d = null;
+let d: Darkify | null = null;
 
 const useThemeStore = create((set) => {
   if (!d) {
-    d = new Darkify(null, {
+    d = new Darkify("", {
       autoMatchTheme: true,
       // useLocalStorage: default is true
       // useSessionStorage: default is false
@@ -18,8 +18,10 @@ const useThemeStore = create((set) => {
   return {
     theme: d.getCurrentTheme(),
     toggleTheme: () => {
-      d.toggleTheme();
-      set({ theme: d.getCurrentTheme() });
+      if (d) {
+        d.toggleTheme();
+        set({ theme: d.getCurrentTheme() });
+      }
     },
   };
 });
