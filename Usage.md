@@ -1,3 +1,32 @@
+## React + Zustand
+```js
+import { create } from "zustand";
+import Darkify from "darkify-js";
+
+let d = null;
+
+const useThemeStore = create((set) => {
+  if (!d) {
+    d = new Darkify(null, {
+      autoMatchTheme: true,
+      // useLocalStorage: default is true
+      // useSessionStorage: default is false
+      // useColorScheme: default is ['#ffffff', '#000000']
+    });
+  }
+
+  return {
+    theme: d.getCurrentTheme(),
+    toggleTheme: () => {
+      d.toggleTheme();
+      set({ theme: d.getCurrentTheme() });
+    },
+  };
+});
+
+export default useThemeStore;
+```
+
 ## TailwindCSS
 
 v3.x
