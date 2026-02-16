@@ -16,7 +16,7 @@ Create a button with any ID
 In your main.js file set some [options]
 ```js
 // main.js
-import Darkify from "darkify-js"
+import Darkify from 'darkify-js'
 
 const options = {
   autoMatchTheme: true,
@@ -27,7 +27,7 @@ const options = {
 // useSessionStorage: default is false
 // useColorScheme: default is ['#ffffff', '#000000']
 
-var darkMode = new Darkify("#element", options)
+var darkMode = new Darkify('#element', options)
 ```
 
 You have full control over css
@@ -37,7 +37,7 @@ You have full control over css
   --foreground: #000;
 }
 
-:root:where([data-theme="dark"]) {
+:root:where([data-theme='dark']) {
   --background: #000;
   --foreground: #fff;
 }
