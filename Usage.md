@@ -40,7 +40,7 @@ export const useTheme = () => {
 
 ```
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/edit/demo-darkifyjs2?file=src%2FApp.tsx)
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fcontexts%2FthemeProvider.tsx)
 
 
 ## React + Zustand
