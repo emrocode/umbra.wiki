@@ -5,7 +5,10 @@ import Darkify from 'darkify-js';
 
 let d: Darkify | undefined;
 
-const useThemeStore = create((set) => {
+const useThemeStore = create<{
+  theme: string;
+  toggleTheme: () => void;
+}>((set) => {
   if (!d) {
     d = new Darkify('', {
       autoMatchTheme: true,
