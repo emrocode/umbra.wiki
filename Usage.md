@@ -40,6 +40,9 @@ export const useTheme = () => {
 
 ```
 
+[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/edit/demo-darkifyjs2?file=src%2FApp.tsx)
+
+
 ## React + Zustand
 ```js
 import { create } from 'zustand';
