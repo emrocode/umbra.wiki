@@ -1,14 +1,16 @@
 ## React
 ```js
 import { createContext, useContext, useState, type ReactNode } from 'react';
-import Darkify from 'darkify-js';
+import Darkify, { type Options } from 'darkify-js';
 
-let d = new Darkify('', {
+const options: Partial<Options> = {
   autoMatchTheme: true,
   // useLocalStorage: default is true
   // useSessionStorage: default is false
   // useColorScheme: default is ['#ffffff', '#000000']
-});
+}
+
+let d = new Darkify('', options);
 
 const ThemeContext = createContext<{
   theme: string;
@@ -45,14 +47,16 @@ export const useTheme = () => {
 ## React + Zustand
 ```js
 import { create } from 'zustand';
-import Darkify from 'darkify-js';
+import Darkify, { type Options } from 'darkify-js';
 
-let d = new Darkify('', {
+const options: Partial<Options> = {
   autoMatchTheme: true,
   // useLocalStorage: default is true
   // useSessionStorage: default is false
   // useColorScheme: default is ['#ffffff', '#000000']
-});
+}
+
+let d = new Darkify('', options);
 
 const useThemeStore = create<{
   theme: string;
