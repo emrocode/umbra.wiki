@@ -44,34 +44,6 @@ export const useTheme = () => {
 
 [![](https://developer.stackblitz.com/img/open_in_stackblitz.svg)][Open in StackBlitz]
 
-## React + Zustand
-```js
-import { create } from 'zustand';
-import Darkify, { type Options } from 'darkify-js';
-
-const options: Partial<Options> = {
-  autoMatchTheme: true,
-  // useLocalStorage: default is true
-  // useSessionStorage: default is false
-  // useColorScheme: default is ['#ffffff', '#000000']
-}
-
-let d = new Darkify('', options);
-
-const useThemeStore = create<{
-  theme: string;
-  toggleTheme: () => void;
-}>((set) => ({
-  theme: d.getCurrentTheme(),
-  toggleTheme: () => {
-    d.toggleTheme();
-    set({ theme: d.getCurrentTheme() });
-  },
-}));
-
-export default useThemeStore;
-```
-
 ## TailwindCSS
 
 v3.x
