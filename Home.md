@@ -23,9 +23,9 @@ const options = {
 };
 
 // autoMatchTheme: default is true
-// useLocalStorage: default is true
-// useSessionStorage: default is false
 // useColorScheme: default is ['#ffffff', '#000000']
+// useStorage: 'local' | 'session' | 'none' default is 'local'
+// usePlugins: []
 
 var darkMode = new Darkify('#element', options)
 ```
@@ -53,8 +53,8 @@ body {
 |Option|Type|Description|
 |:-----|:---|:----------|
 |autoMatchTheme|Boolean|Automatically select the default system theme|
-|useLocalStorage|Boolean|Use local storage (Stores data that persists beyond the current browser session)|
-|useSessionStorage|Boolean|Use session storage (Stores data that is only needed during the current browser session)|
+|useStorage|'local'|Use local storage (Stores data that persists beyond the current browser session)|
+|useStorage|'session'|Use session storage (Stores data that is only needed during the current browser session)|
 |useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 
 ## Examples
