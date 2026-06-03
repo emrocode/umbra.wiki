@@ -54,7 +54,7 @@ body {
 |useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 |useStorage|'local'|Use local storage (Stores data that persists beyond the current browser session)|
 |useStorage|'session'|Use session storage (Stores data that is only needed during the current browser session)|
-|usePlugins|string[]|See [Plugins] docs|
+|usePlugins|string[]|See [plugins] docs|
 
 ## Examples
 - [Vite (Vanilla)]
@@ -66,7 +66,7 @@ body {
 
 [Umbra]: https://npmx.dev/package/@emrocode/umbra
 [options]: #options
-[Plugins]: /emrocode/umbra/wiki/plugins
+[plugins]: /emrocode/umbra/wiki/plugins
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-umbra1?file=index.js
 [Vite (React)]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
