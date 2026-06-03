@@ -67,7 +67,7 @@ body {
 [Umbra]: https://npmx.dev/package/@emrocode/umbra
 [options]: #options
 [Plugins]: /emrocode/umbra/wiki/plugins
-[Vite (Vanilla)]: https://stackblitz.com/edit/demo-darkifyjs1?file=index.js
-[Vite (React)]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fmain.tsx
+[Vite (Vanilla)]: https://stackblitz.com/edit/demo-umbra1?file=index.js
+[Vite (React)]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
 [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]: https://breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/
