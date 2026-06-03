@@ -1,10 +1,10 @@
-## 🌚 Welcome to darkify-js wiki!
-[Darkify] is a lightweight library designed to implement dark mode on any website with __minimal__ configuration.
+## 🌚 Welcome to Umbra wiki!
+[Umbra] is a lightweight library designed to implement dark mode on any website with __minimal__ configuration.
 
 ### 📦 Installation
-To install `darkify-js` in your project, you can use npm or any other package manager:
+To install `umbra` in your project, you can use npm or any other package manager:
 ```bash
-npm install darkify-js
+npm install @emrocode/umbra
 ```
 
 ### ⚙️ Setup
@@ -16,18 +16,16 @@ Create a button with any ID
 In your main.js file set some [options]
 ```js
 // main.js
-import Darkify from 'darkify-js'
+import Umbra from '@emrocode/umbra'
 
 const options = {
   autoMatchTheme: true,
+  // useColorScheme: ['#ffffff', '#000000'],
+  // useStorage: 'local',
+  // usePlugins: []
 };
 
-// autoMatchTheme: default is true
-// useColorScheme: default is ['#ffffff', '#000000']
-// useStorage: 'local' | 'session' | 'none' default is 'local'
-// usePlugins: []
-
-var darkMode = new Darkify('#element', options)
+var umbra = new Umbra('#element', options)
 ```
 
 You have __full control__ over css
@@ -53,9 +51,10 @@ body {
 |Option|Type|Description|
 |:-----|:---|:----------|
 |autoMatchTheme|Boolean|Automatically select the default system theme|
+|useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 |useStorage|'local'|Use local storage (Stores data that persists beyond the current browser session)|
 |useStorage|'session'|Use session storage (Stores data that is only needed during the current browser session)|
-|useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
+|usePlugins|string[]|See [Plugins] docs|
 
 ## Examples
 - [Vite (Vanilla)]
@@ -65,8 +64,9 @@ body {
 - [cssscript.com/minimal-automatic-dark-mode]
 - [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]
 
-[Darkify]: https://npmx.dev/package/darkify-js
+[Umbra]: https://npmx.dev/package/@emrocode/umbra
 [options]: #options
+[Plugins]: ../plugins
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-darkifyjs1?file=index.js
 [Vite (React)]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
