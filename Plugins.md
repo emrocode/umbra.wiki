@@ -27,7 +27,7 @@ The `host` parameter is your Umbra instance. You can call:
 
 ```ts
 class MyPlugin implements Plugin {
-  public static readonly pluginId = 'd-<something>'; // Required
+  public static readonly pluginId = 'u-<something>'; // Required
   private host: any;
 
   constructor(host: any) {
