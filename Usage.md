@@ -10,7 +10,7 @@ const options: Partial<Options> = {
   // usePlugins: []
 }
 
-let u = new Umbra('', options);
+let umbra = new Umbra('', options);
 
 const ThemeContext = createContext<{
   theme: string;
@@ -18,11 +18,11 @@ const ThemeContext = createContext<{
 } | null>(null);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setTheme] = useState<string>(() => u.getCurrentTheme());
+  const [theme, setTheme] = useState<string>(() => umbra.getCurrentTheme());
 
   const toggleTheme = () => {
-    u.toggleTheme();
-    setTheme(u.getCurrentTheme());
+    umbra.toggleTheme();
+    setTheme(umbra.getCurrentTheme());
   };
 
   return (
@@ -75,4 +75,4 @@ v4.x
 }
 ```
 
-[Open in StackBlitz]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fcontexts%2FthemeProvider.tsx
+[Open in StackBlitz]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fcontexts%2FthemeProvider.tsx
