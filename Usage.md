@@ -1,16 +1,16 @@
 ## React
 ```js
 import { createContext, useContext, useState, type ReactNode } from 'react';
-import Darkify, { type Options } from 'darkify-js';
+import Umbra, { type Options } from '@emrocode/umbra';
 
 const options: Partial<Options> = {
   autoMatchTheme: true,
-  // useLocalStorage: default is true
-  // useSessionStorage: default is false
-  // useColorScheme: default is ['#ffffff', '#000000']
+  // useColorScheme: ['#ffffff', '#000000'],
+  // useStorage: 'local',
+  // usePlugins: []
 }
 
-let d = new Darkify('', options);
+let u = new Umbra('', options);
 
 const ThemeContext = createContext<{
   theme: string;
@@ -18,11 +18,11 @@ const ThemeContext = createContext<{
 } | null>(null);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setTheme] = useState<string>(() => d.getCurrentTheme());
+  const [theme, setTheme] = useState<string>(() => u.getCurrentTheme());
 
   const toggleTheme = () => {
-    d.toggleTheme();
-    setTheme(d.getCurrentTheme());
+    u.toggleTheme();
+    setTheme(u.getCurrentTheme());
   };
 
   return (
