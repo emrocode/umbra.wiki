@@ -5,13 +5,13 @@ Plugins allow you to extend [Umbra] with custom UI components or behavior.
 ## Interface
 ```ts
 export interface Plugin<T extends HTMLElement = HTMLElement> {
-  /** Optional: Element rendered by the plugin */
+  // Optional: Element rendered by the plugin
   el?: T;
-  /** Required: Render the plugin UI */
+  // Required: Render the plugin UI
   render(): void | T;
-  /** Optional: Called when theme changes */
+  // Optional: Called when theme changes
   onThemeChange?: (theme: string) => void;
-  /** Optional: Called when Umbra is destroyed */
+  // Optional: Called when Umbra is destroyed
   onDestroy?: () => void;
 }
 ```
