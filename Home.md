@@ -66,7 +66,7 @@ body {
 
 [Umbra]: https://npmx.dev/package/@emrocode/umbra
 [options]: #options
-[Plugins]: ../plugins
+[Plugins]: /emrocode/umbra/wiki/plugins
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-darkifyjs1?file=index.js
 [Vite (React)]: https://stackblitz.com/edit/demo-darkifyjs2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
