@@ -54,7 +54,7 @@ body {
 |useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 |useStorage|'local'|Use local storage (Stores data that persists beyond the current browser session)|
 |useStorage|'session'|Use session storage (Stores data that is only needed during the current browser session)|
-|usePlugins|[]|See [plugins] docs|
+|usePlugins|-|See [plugins] docs|
 
 ## Examples
 - [Vite (Vanilla)]
