@@ -68,8 +68,8 @@ body {
 
 ## Examples
 - [HTML/CSS]
-- [Vite/Vanilla]
-- [Vite/React/TS]
+- [Vite/Vanilla] &rarr; [Live]
+- [Vite/React]
 
 ## Community articles
 - [cssscript.com/minimal-automatic-dark-mode]
@@ -80,6 +80,7 @@ body {
 [plugins]: /emrocode/umbra/wiki/plugins
 [HTML/CSS]: https://stackblitz.com/edit/umbra-demo0?file=index.html
 [Vite/Vanilla]: https://stackblitz.com/edit/demo-umbra1?file=index.js
-[Vite/React/TS]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
+[Live]: https://umbra-demo-l9tt.bolt.host/
+[Vite/React]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
 [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]: https://breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/
