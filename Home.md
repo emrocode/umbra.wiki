@@ -64,7 +64,7 @@ body {
 - [cssscript.com/minimal-automatic-dark-mode]
 - [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]
 
-[Umbra]: https://npmx.dev/package/@emrocode/umbra
+[Umbra]: https://npm.im/@emrocode/umbra
 [options]: #options
 [plugins]: /emrocode/umbra/wiki/plugins
 [Vite (Vanilla)]: https://stackblitz.com/edit/demo-umbra1?file=index.js
