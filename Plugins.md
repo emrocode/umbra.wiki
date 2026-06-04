@@ -47,5 +47,5 @@ class MyPlugin implements Plugin {
 }
 ```
 
-[Umbra]: https://npmx.dev/package/@emrocode/umbra
+[Umbra]: https://npm.im/@emrocode/umbra
 [keyboard-shortcut]: /emrocode/umbra/tree/main/plugins/keyboard-shortcut
