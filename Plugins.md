@@ -1,9 +1,6 @@
+## 🧩 Create custom plugins
 Plugins allow you to extend [Umbra] with custom UI components or behavior.
 
-## Plugins
-- [keyboard-shortcut]: this plugin adds keyboard shortcut handling
-
-## Create custom plugins for Umbra
 ### Interface
 ```ts
 export interface Plugin<T extends HTMLElement = HTMLElement> {
@@ -46,6 +43,9 @@ class MyPlugin implements Plugin {
   }
 }
 ```
+
+## Plugins
+- [keyboard-shortcut]: this plugin adds keyboard shortcut handling
 
 [Umbra]: https://npm.im/@emrocode/umbra
 [keyboard-shortcut]: /emrocode/umbra/tree/main/plugins/keyboard-shortcut
