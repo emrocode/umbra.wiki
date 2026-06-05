@@ -3,7 +3,7 @@
 
 ### 🚀 Easy usage via CDN
 ```html
-<script src="https://unpkg.com/@emrocode/umbra@1.0.0/dist/umbra.umd.js"></script>
+<script src="https://unpkg.com/@emrocode/umbra/dist/umbra.umd.js"></script>
 <script type="text/javascript">
   var umbra = new Umbra('button');
   console.info(umbra);
