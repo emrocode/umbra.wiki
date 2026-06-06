@@ -78,7 +78,7 @@ body {
 [Umbra]: https://npm.im/@emrocode/umbra
 [options]: #options
 [plugins]: /emrocode/umbra/wiki/plugins
-[HTML/CSS]: https://stackblitz.com/edit/umbra-demo0?file=index.html
+[HTML/CSS]: https://stackblitz.com/edit/demo-umbra0?file=index.html
 [Vite/Vanilla]: https://stackblitz.com/edit/demo-umbra1?file=index.js
 [Live]: https://umbra-demo-l9tt.bolt.host/
 [Vite/React]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
