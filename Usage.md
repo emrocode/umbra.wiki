@@ -1,5 +1,5 @@
 ## React
-```js
+```ts
 import { createContext, useContext, useState, type ReactNode } from 'react';
 import Umbra, { type Options } from '@emrocode/umbra';
 
@@ -43,6 +43,35 @@ export const useTheme = () => {
 ```
 
 [![](https://developer.stackblitz.com/img/open_in_stackblitz.svg)][Open in StackBlitz]
+
+## Next.js
+To prevent the Flash of Unstyled Content (FOUC) when using Umbra with Server-Side Rendering (SSR) in Next.js, you must inject an inline, blocking script into your `RootLayout`. This ensures the user's preferred theme is applied to the HTML document before the browser renders the page.
+
+> [!IMPORTANT]
+> Add the `"use client"` directive to the top of any theme toggle or provider that interacts with `localStorage` or Umbra dynamically. Keep `RootLayout` as a Server Component to preserve optimal caching and SEO performance.
+
+Implement this structure in your `app/layout.tsx` file:
+```ts
+// app/layout.tsx
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}})()`,
+          }}
+        />
+      </head>
+      <body>{children}</body>
+    </html>
+  )
+}
+```
 
 ## TailwindCSS
 
