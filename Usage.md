@@ -18,7 +18,7 @@ const ThemeContext = createContext<{
 } | null>(null);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setTheme] = useState<string>(() => umb.getCurrentTheme());
+  const [theme, setTheme] = useState<string>(umb.getCurrentTheme());
 
   const toggleTheme = () => {
     umb.toggleTheme();
