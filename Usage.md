@@ -10,7 +10,7 @@ const options: Partial<Options> = {
   // usePlugins: []
 }
 
-let umbra = new Umbra('', options);
+let umb = new Umbra(options);
 
 const ThemeContext = createContext<{
   theme: string;
@@ -18,11 +18,11 @@ const ThemeContext = createContext<{
 } | null>(null);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [theme, setTheme] = useState<string>(() => umbra.getCurrentTheme());
+  const [theme, setTheme] = useState<string>(() => umb.getCurrentTheme());
 
   const toggleTheme = () => {
-    umbra.toggleTheme();
-    setTheme(umbra.getCurrentTheme());
+    umb.toggleTheme();
+    setTheme(umb.getCurrentTheme());
   };
 
   return (
