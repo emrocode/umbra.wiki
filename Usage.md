@@ -73,6 +73,7 @@ export default function RootLayout({
 }
 ```
 
+
 ## TailwindCSS
 
 v3.x
