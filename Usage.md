@@ -108,4 +108,4 @@ v4.x
 ```
 
 [Open in StackBlitz]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fcontexts%2FthemeProvider.tsx
-[Open in v0]: https://v0.app/templates/dark-mode-toggle-umbra-7onwdRdhRvG?ref=94R4MY
+[Open in v0]: https://v0.app/emrocode/chat/dark-mode-toggle-8sH6Omq2x1g
