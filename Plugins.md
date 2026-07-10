@@ -1,21 +1,15 @@
-## 🧩 Create custom plugins
+## Plugins
+- [keyboard-shortcut]: this plugin adds keyboard shortcut handling
+- [view-transitions]: this plugin adds view transitions support
+
+## Create custom plugins
 Plugins allow you to extend [Umbra] with custom UI components or behavior.
 
-### Interface
-```ts
-export interface Plugin<T extends HTMLElement = HTMLElement> {
-  el?: T;
-  render(): void | T;
-  onThemeChange?: (theme: string) => void;
-  onDestroy?: () => void;
-}
-```
-
 ### Lifecycle
-1. **Constructor** - Plugin is instantiated with the Umbra instance as `host`
-2. **render()** - Called during initialization
-3. **onThemeChange()** - Called whenever the theme changes (including sync from other tabs)
-4. **onDestroy()** - Called when `umbra.destroy()` is invoked
+1. **_Constructor_** - Plugin is instantiated with the Umbra instance as `host`
+2. **_render()_** - Called during initialization
+3. **_onThemeChange()_** - Called whenever the theme changes (including sync from other tabs)
+4. **_onDestroy()_** - Called when `umbra.destroy()` is invoked
 
 ### Accessing methods
 The `host` parameter is your Umbra instance. You can call:
@@ -39,10 +33,6 @@ class MyPlugin implements Plugin {
   }
 }
 ```
-
-## Plugins
-- [keyboard-shortcut]: this plugin adds keyboard shortcut handling
-- [view-transitions]: this plugin adds view transitions support
 
 [Umbra]: https://npm.im/@emrocode/umbra
 [keyboard-shortcut]: /emrocode/umbra/tree/main/plugins/keyboard-shortcut
