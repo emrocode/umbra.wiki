@@ -46,6 +46,8 @@ class MyPlugin implements Plugin {
 
 ## Plugins
 - [keyboard-shortcut]: this plugin adds keyboard shortcut handling
+- [view-transitions]: this plugin adds view transitions support
 
 [Umbra]: https://npm.im/@emrocode/umbra
 [keyboard-shortcut]: /emrocode/umbra/tree/main/plugins/keyboard-shortcut
+[view-transitions]: /emrocode/umbra/tree/main/plugins/view-transitions
