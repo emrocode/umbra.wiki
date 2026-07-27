@@ -1,5 +1,5 @@
 ## 🌚 Welcome to Umbra wiki!
-[Umbra] is a lightweight library designed to implement dark mode on any website with __minimal__ configuration.
+[Umbra] is a lightweight library designed to implement dark mode on any website with __minimal__ configuration
 
 ### 🚀 Easy usage via CDN
 ```html
@@ -9,7 +9,6 @@
   console.info(umbra);
 </script>
 ```
-
 
 ### 📦 Installation
 To install `umbra` in your project, you can use npm or any other package manager:
@@ -57,18 +56,20 @@ body {
 }
 ```
 
+See [usage]
+
 ## Options
 |Option|Type|Description|
 |:-----|:---|:----------|
-|autoMatchTheme|Boolean|Automatically select the default system theme|
+|autoMatchTheme|boolean|Automatically select the default system theme|
 |useColorScheme|[string, string?]|Defines the color of the browser navigation bar on mobile devices to match the theme of your website|
 |useStorage|'local'|Use local storage (Stores data that persists beyond the current browser session)|
 |useStorage|'session'|Use session storage (Stores data that is only needed during the current browser session)|
-|usePlugins|-|See [plugins] docs|
+|usePlugins|-|See [plugins]|
 
 ## Examples
 - [HTML/CSS]
-- [Vite/Vanilla] &rarr; [Live]
+- [Vite/Vanilla]
 - [Vite/React]
 
 ## Community articles
@@ -77,10 +78,10 @@ body {
 
 [Umbra]: https://npm.im/@emrocode/umbra
 [options]: #options
+[usage]: /emrocode/umbra/wiki/usage
 [plugins]: /emrocode/umbra/wiki/plugins
 [HTML/CSS]: https://stackblitz.com/edit/demo-umbra0?file=index.html
 [Vite/Vanilla]: https://stackblitz.com/edit/demo-umbra1?file=index.js
-[Live]: https://umbra-demo-l9tt.bolt.host/
 [Vite/React]: https://stackblitz.com/edit/demo-umbra2?file=src%2Fmain.tsx
 [cssscript.com/minimal-automatic-dark-mode]: https://www.cssscript.com/minimal-automatic-dark-mode/
 [breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/]: https://breakdance4fun.supadezign.com/how-to-create-a-dark-mode-toggle-in-breakdance/
