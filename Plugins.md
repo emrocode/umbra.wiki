@@ -5,7 +5,7 @@
 ## Create custom plugins
 Plugins allow you to extend [Umbra] with custom UI components or behavior.
 
-### Lifecycle
+### 🌱 Lifecycle
 1. **_Constructor_** - Plugin is instantiated with the Umbra instance as `host`
 2. **_render()_** - Called during initialization
 3. **_onThemeChange()_** - Called whenever the theme changes (including sync from other tabs)
